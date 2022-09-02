@@ -48,3 +48,5 @@ Then run
 ```bash
 $ xvfb-run yarn test
 ```
+
+This method is the one shown on [code.visualstudio.com](https://code.visualstudio.com/api/working-with-extensions/continuous-integration).

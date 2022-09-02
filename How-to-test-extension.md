@@ -1,4 +1,15 @@
-## How to test developing extension
+This page describes how to test extension.
+
+We assume that there are two types of tests.
+
+1. tests to check the behavior during development
+   - e.g. in development environment
+2. tests to ensure that a defined functionality has been implemented and is working properly
+   - e.g. in CI
+
+Here we explain how to test developed (1) / developing (2) extensions respectively.
+
+## How to test developing extensions
 
 Run
 
@@ -13,12 +24,21 @@ To use .vsix,
 * right-click on .vsix and select `Install Extension VSIX`
 * open `EXTENSION` window, select `Install from VSIX...`, and open .vsix with file explorer.
 
-## How to test developed extension
+## How to test developed extensions
 
-In case of Linux, you needs virtual desktop environment, for example `xvfb-run` in Ubuntu.
+To test developed extension, you must run and pass test suites.
+
+In Windows or MacOS, just run
+
+```bash
+$ yarn test
+```
+
+In case of Linux, you need virtual desktop environment, for example `xvfb-run` in Ubuntu.
 Otherwise you will get a `Missing X server or $DISPLAY` error.
 
 To run test, run
+
 ```bash
 $ sudo apt install xvfb
 ```

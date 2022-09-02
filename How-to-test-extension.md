@@ -7,7 +7,7 @@ We assume that there are two types of tests.
 2. tests to ensure that a defined functionality has been implemented and is working properly
    - e.g. in CI
 
-Here we explain how to test developed (1) / developing (2) extensions respectively.
+Here we explain how to test developing (1) / developed (2) extensions respectively.
 
 ## How to test developing extensions
 

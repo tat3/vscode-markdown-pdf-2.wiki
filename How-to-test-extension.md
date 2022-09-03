@@ -11,10 +11,14 @@ Here we explain how to test developing (1) / developed (2) extensions respective
 
 ## How to test developing extensions
 
+package.json has a template of extension version.
+You need replace it with some semantic version.
+
 Run
 
 ```bash
 $ yarn install
+$ sed -i -e "s/EXTENSION_VERSION/0.1.0/g" package.json
 $ vsce package
 ```
 

@@ -11,18 +11,13 @@ Here we explain how to test developing (1) / developed (2) extensions respective
 
 ## How to test developing extensions
 
-package.json has a template of extension version.
-You need replace it with some semantic version.
-
 Run
 
 ```bash
-$ yarn install
-$ sed -i -e "s/EXTENSION_VERSION/0.1.0/g" package.json
 $ vsce package
 ```
 
-Then you will get `markdown-pdf-2-x.x.x.vsix`.
+Then you will get `markdown-pdf-2-x.x.x-x.vsix`.
 To use .vsix,
 
 * right-click on .vsix and select `Install Extension VSIX`
@@ -53,4 +48,4 @@ Then run
 $ xvfb-run yarn test
 ```
 
-This method is the one shown on [code.visualstudio.com](https://code.visualstudio.com/api/working-with-extensions/continuous-integration).
+This method is shown on [code.visualstudio.com](https://code.visualstudio.com/api/working-with-extensions/continuous-integration).
